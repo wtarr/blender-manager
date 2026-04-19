@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Blender Manager launcher — activates the venv and runs the app.
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$SCRIPT_DIR"
+exec "$SCRIPT_DIR/.venv/bin/python" -m blender_manager "$@"
